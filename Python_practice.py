@@ -19,9 +19,11 @@ print(f"Total bill: Rs.{total}")
 
 
 
+
 # Q1.2 (Profile Card) Take name, age and city as input from the user.
 #      Print: "Hi <name>, you are <age> years old and live in <city>."
 #      Next year's age should also be printed.
+
 
 
 name = input("Enter your name: ")
@@ -33,6 +35,7 @@ print(f"Your are {age} years old")
 print(f"Live in {city}")
 print(f"Next year's age: {next_year_age}")
 
+
 #Output-->
 # Hi Rojalin
 # Your are 25 years old
@@ -40,8 +43,11 @@ print(f"Next year's age: {next_year_age}")
 # Next year's age: 26
 
 
+
 # Q1.3 (Type Check) Create variables of type int, float, str, bool and
 #      None. Print each value along with its type using type().
+
+
 
 a=100 
 b=25.5
@@ -55,12 +61,14 @@ print(f"d {type(d)}")
 print(f"e {type(e)}")
 
 
+
 #Output--->
 # a <class 'int'>
 # b <class 'float'>
 # c <class 'str'>
 # d <class 'bool'>
 # e <class 'NoneType'>
+
 
 
 
