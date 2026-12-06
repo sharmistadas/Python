@@ -1,5 +1,4 @@
 
-'''
 # Q1. WAP to print Fibonacci series using function
 
 def fibonacci(n):
@@ -197,7 +196,7 @@ elif num < 0:
 else:
     print("Its Zero")
 
- '''
+
 
 # Q8. Student Grade Calculator
 # Accept marks from the user and display the grade.
@@ -209,6 +208,17 @@ else:
 # Below 60 -> Fail
 #
 # Validate marks between 0 and 100.
+Result=int(input("Enter your mark:"))
+if (Result >= 90) and (Result <=100):
+    print("Grade- A")
+elif (Result >=80) and (Result <= 89):
+    print("Grade- B")
+elif (Result>=70) and (Result<=79):
+    print("Grade- C")
+elif (Result >=60) and (Result<=69):
+    print("Grade- D")
+else:
+    print("Fail")
 
 
 # Q9. Login Validation
@@ -219,6 +229,16 @@ else:
 #
 # If both are correct, print "Login Successful".
 # Otherwise, print "Invalid Credentials".
+name=input("Enter Username:")
+pasw=int(input("Enter password:"))
+if name=="admin":
+    if pasw==12345:
+        print("Login Successful")
+    else:
+        print("Invalid Credentials")
+else:
+    print("Invalid Credentials")
+
 
 
 # Q10. Electricity Bill Calculator
@@ -230,5 +250,23 @@ else:
 # Above 300     -> Rs. 7 per unit
 #
 # Calculate the bill using slab-wise rates.
+units=int(input("Enter electricity units:"))
+if units < 0:
+    print("Invalid Units")
 
+elif units <= 100:
+    bill = units * 2
+    print("Total Electricity Bill: Rs.", bill)
+
+elif units <= 200:
+    bill = (100 * 2) + (units - 100) * 3
+    print("Total Electricity Bill: Rs.", bill)
+
+elif units <= 300:
+    bill = (100 * 2) + (100 * 3) + (units - 200) * 5
+    print("Total Electricity Bill: Rs.", bill)
+
+else:
+    bill = (100 * 2) + (100 * 3) + (100 * 5) + (units - 300) * 7
+    print("Total Electricity Bill: Rs.", bill)
 
