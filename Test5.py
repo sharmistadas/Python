@@ -1,7 +1,7 @@
 
-# # Q1. WAP to print Fibonacci series using function
+# Q1. WAP to print Fibonacci series using function
 
-# def fibonacci(n):
+def fibonacci(n):
     a = 0
     b = 1
 
@@ -17,7 +17,7 @@ fibonacci(7)
 # # 0 1 1 2 3 5 8
 
 
-# # Q2. WAP to print factorial using recursion
+# Q2. WAP to print factorial using recursion
 
 def factorial(n):
     if n == 1:
@@ -26,8 +26,8 @@ def factorial(n):
 
 print(factorial(5))
 
-# # Output:
-# # 120
+# Output:
+# 120
 
 # #Q3. WAP to input 2 numbers and print their sum 
 
