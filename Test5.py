@@ -1,4 +1,5 @@
 
+'''
 # Q1. WAP to print Fibonacci series using function
 
 def fibonacci(n):
@@ -76,3 +77,158 @@ print(a>=b)
 # Enter a number:18
 # Enter a number:12
 # True
+
+
+
+
+# =====================================================
+# PYTHON SESSION 2 - PRACTICE QUESTIONS
+# Topics: Strings and Conditional Statements
+# =====================================================
+
+
+# Q1. String Length
+# Take a string from the user and print its length using len().
+
+Name=input("Enter your Name:")
+print("Length of your name:", len(Name))
+
+# Output
+# Enter your Name:Chanu
+# Length of your name: 5
+
+
+# Q2. String Indexing
+# Take a word from the user and print:
+# First character
+# Last character
+# Third character
+
+Location=input("Enter your Location:")
+print("First character:",Location[0])
+print("Last character:",Location[-1])
+print("Third character:",Location[2])
+
+
+# Output
+# Enter your Location:Jagatsinghtpur
+# First character: J
+# Last character: r
+# Third character: g
+
+
+# Q3. String Slicing
+# Take a string from the user and print:
+# First 3 characters
+# Last 3 characters
+# Reverse of the string
+
+Location=input("Enter your location:")
+print("First 3 characters:",Location[:3])
+print("Last 3 characters:",Location[-3:])
+print("Reverse of string:",Location[::-1])
+
+# Output
+# Enter your location:Jagatsinghtpur
+# First 3 characters: Jag
+# Last 3 characters: pur
+# Reverse of string: rupthgnistagaJ
+
+
+# Q4. String Functions
+# Take a string from the user and display:
+# Uppercase
+# Lowercase
+# First letter capitalized
+# Replace spaces with "-"
+
+Location=input("Enter your location:")
+print("Uppercase:",Location.upper())
+print("Lowercase:",Location.lower())
+print("First letter capitalized:",Location.capitalize())
+print("Replace spaces:",Location.replace(" ","_"))
+
+# OutPut
+# Enter your location:Jagatsingh Pur
+# Uppercase: JAGATSINGH PUR
+#
+
+# Q5. Palindrome String
+# Write a program to check whether a given string
+# is a palindrome or not.
+# Example: madam -> Palindrome
+
+text=input("Enter a word:")
+if text==text[::-1]:
+    print("Palindrome")
+else:
+    print("Not Palindrome")
+# Output
+# Enter a word:pop
+# Palindrome
+# Enter a word:java
+# Not Palindrome
+ Lowercase: jagatsingh pur
+# First letter capitalized: Jagatsingh pur
+# Replace spaces: Jagatsingh_Pur
+
+
+# Q6. Even or Odd
+# Take an integer from the user and check whether
+# it is even or odd using if-else.
+num=int(input("Enter a number:"))
+rem=num%2
+if rem==0:
+    print("Even")
+else:
+    print("Odd")
+# Output
+# Enter a number:10
+# Even
+
+# Q7. Positive, Negative or Zero
+# Accept a number and check whether it is positive,
+# negative or zero using if-elif-else.
+num=int(input("Enter a number:"))
+if num > 0:
+    print("Its positive")
+elif num < 0:
+    print("Its Negative")
+else:
+    print("Its Zero")
+
+ '''
+
+# Q8. Student Grade Calculator
+# Accept marks from the user and display the grade.
+#
+# 90-100  -> A
+# 80-89   -> B
+# 70-79   -> C
+# 60-69   -> D
+# Below 60 -> Fail
+#
+# Validate marks between 0 and 100.
+
+
+# Q9. Login Validation
+# Create a simple login program.
+#
+# Correct username: admin
+# Correct password: 12345
+#
+# If both are correct, print "Login Successful".
+# Otherwise, print "Invalid Credentials".
+
+
+# Q10. Electricity Bill Calculator
+# Accept electricity units and calculate the bill.
+#
+# 0-100 units    -> Rs. 2 per unit
+# 101-200 units -> Rs. 3 per unit
+# 201-300 units -> Rs. 5 per unit
+# Above 300     -> Rs. 7 per unit
+#
+# Calculate the bill using slab-wise rates.
+
+
