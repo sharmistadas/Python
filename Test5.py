@@ -150,7 +150,8 @@ print("Replace spaces:",Location.replace(" ","_"))
 # OutPut
 # Enter your location:Jagatsingh Pur
 # Uppercase: JAGATSINGH PUR
-#
+
+
 
 # Q5. Palindrome String
 # Write a program to check whether a given string
@@ -162,19 +163,22 @@ if text==text[::-1]:
     print("Palindrome")
 else:
     print("Not Palindrome")
+
 # Output
 # Enter a word:pop
 # Palindrome
 # Enter a word:java
 # Not Palindrome
- Lowercase: jagatsingh pur
+# Lowercase: jagatsingh pur
 # First letter capitalized: Jagatsingh pur
 # Replace spaces: Jagatsingh_Pur
+
 
 
 # Q6. Even or Odd
 # Take an integer from the user and check whether
 # it is even or odd using if-else.
+
 num=int(input("Enter a number:"))
 rem=num%2
 if rem==0:
@@ -185,9 +189,11 @@ else:
 # Enter a number:10
 # Even
 
+
 # Q7. Positive, Negative or Zero
 # Accept a number and check whether it is positive,
 # negative or zero using if-elif-else.
+
 num=int(input("Enter a number:"))
 if num > 0:
     print("Its positive")
@@ -208,6 +214,7 @@ else:
 # Below 60 -> Fail
 #
 # Validate marks between 0 and 100.
+
 Result=int(input("Enter your mark:"))
 if (Result >= 90) and (Result <=100):
     print("Grade- A")
@@ -221,6 +228,7 @@ else:
     print("Fail")
 
 
+
 # Q9. Login Validation
 # Create a simple login program.
 #
@@ -229,6 +237,7 @@ else:
 #
 # If both are correct, print "Login Successful".
 # Otherwise, print "Invalid Credentials".
+
 name=input("Enter Username:")
 pasw=int(input("Enter password:"))
 if name=="admin":
@@ -241,6 +250,7 @@ else:
 
 
 
+
 # Q10. Electricity Bill Calculator
 # Accept electricity units and calculate the bill.
 #
@@ -250,6 +260,8 @@ else:
 # Above 300     -> Rs. 7 per unit
 #
 # Calculate the bill using slab-wise rates.
+
+
 units=int(input("Enter electricity units:"))
 if units < 0:
     print("Invalid Units")
