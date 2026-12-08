@@ -215,6 +215,7 @@ else:
 #
 # Validate marks between 0 and 100.
 
+
 Result=int(input("Enter your mark:"))
 if (Result >= 90) and (Result <=100):
     print("Grade- A")
@@ -237,6 +238,7 @@ else:
 #
 # If both are correct, print "Login Successful".
 # Otherwise, print "Invalid Credentials".
+
 
 name=input("Enter Username:")
 pasw=int(input("Enter password:"))
