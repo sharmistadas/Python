@@ -284,3 +284,86 @@ else:
     bill = (100 * 2) + (100 * 3) + (100 * 5) + (units - 300) * 7
     print("Total Electricity Bill: Rs.", bill)
 
+
+
+
+# =====================================================
+# PYTHON SESSION 3 - LIST & TUPLE PRACTICE
+# =====================================================
+
+
+# Q1. Create a List
+# Create a list of 5 student names.
+# Print the complete list and its length.
+
+
+# Q2. List Indexing
+# Create a list of 5 numbers.
+# Print:
+# First element
+# Last element
+# Third element
+
+
+# Q3. List Slicing
+# Create a list of 10 numbers.
+# Print:
+# First 5 elements
+# Last 3 elements
+# Reverse the list
+
+
+# Q4. List Methods
+# Create a list of 5 fruits.
+# Perform the following operations:
+# append()
+# insert()
+# remove()
+# pop()
+# sort()
+# reverse()
+# Print the list after each operation.
+
+
+# Q5. Sum and Average
+# Take 5 numbers from the user and store them
+# in a list.
+# Calculate and print the sum and average.
+
+
+# Q6. Find Maximum and Minimum
+# Create a list of 5 numbers.
+# Find and print the maximum and minimum values
+# using max() and min().
+
+
+# Q7. Remove Duplicates
+# Create a list containing duplicate numbers.
+# Remove duplicate elements and print the
+# updated list.
+
+
+# Q8. Separate Even and Odd Numbers
+# Create a list of 10 numbers.
+# Separate even and odd numbers into two lists.
+# Print both lists.
+
+
+# Q9. Tuple Operations
+# Create a tuple containing 5 different values.
+# Perform the following operations:
+# Print the tuple.
+# Print its length.
+# Access the first and last elements.
+# Count an element using count().
+# Find an element's position using index().
+
+
+# Q10. List vs Tuple
+# Create one list and one tuple containing
+# 5 numbers each.
+# Print both.
+# Try to modify the second element of both.
+# Observe the difference between mutable
+# and immutable data types.
+
